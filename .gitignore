@@ -1,0 +1,10 @@
+node_modules/
+.aistudio/
+public/assets/aistudio/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example

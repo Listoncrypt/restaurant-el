@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Bar El Parian | Puebla, Mexico",
+  "description": "Restaurant Bar El Parian is located at Av 7 Ote 215, Centro histórico de Puebla, 72000 Heroica Puebla de Zaragoza, Pue., Mexico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
